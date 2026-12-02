@@ -64,11 +64,13 @@
 | ORG-AGL50-RIPE    | 310    |
 | OSRHE             | 306    |
 | ORG-AGL38-RIPE    | 291    |
+| ORG-EIMS3-RIPE    | 287    |
 | HOTWI             | 286    |
 | PER1              | 286    |
 | ORG-CA9-RIPE      | 285    |
 | EGNL-1            | 284    |
 | ORG-BGI3-RIPE     | 279    |
+| ORG-TL694-RIPE    | 277    |
 | ORG-SRaT1-RIPE    | 275    |
 | COGC              | 273    |
 | ORG-ISS40-RIPE    | 267    |
@@ -76,7 +78,6 @@
 | ORG-MA42-RIPE     | 264    |
 | ORG-OG1-RIPE      | 262    |
 | CS-2821           | 255    |
-| ORG-TL694-RIPE    | 252    |
 | PIHL-4            | 247    |
 | ORG-TA45-RIPE     | 246    |
 | ORACLE-4          | 245    |
@@ -101,6 +102,8 @@
 | ORG-XG42-RIPE     | 209    |
 | CLOUD14           | 204    |
 | ORG-FSSL4-RIPE    | 202    |
+| BROAD-5           | 201    |
+| IL-892            | 201    |
 | ORG-WBB1-RIPE     | 200    |
 | ORG-GCI2-RIPE     | 197    |
 | HWC-33            | 195    |
@@ -472,6 +475,7 @@
 | PAN-22            | 41     |
 | RCC-182           | 41     |
 | WCL-100           | 41     |
+| DL-750            | 40     |
 | NETPR-14          | 40     |
 | ORG-CISP3-AP      | 40     |
 | ORG-IA2050-RIPE   | 40     |
@@ -624,6 +628,7 @@
 | FL-379            | 28     |
 | ORG-CE81-RIPE     | 28     |
 | ORG-FL311-RIPE    | 28     |
+| ORG-HCN5-RIPE     | 28     |
 | ORG-ISS3-RIPE     | 28     |
 | ORG-LL72-RIPE     | 28     |
 | ORG-MA1-RIPE      | 28     |
@@ -649,6 +654,7 @@
 | ORG-TS374-RIPE    | 27     |
 | ORG-TUHV1-RIPE    | 27     |
 | RHTC              | 27     |
+| USC-6             | 27     |
 | CBL1              | 26     |
 | FSGL-5            | 26     |
 | HOSTU-4           | 26     |
@@ -679,6 +685,7 @@
 | ORG-FE72-RIPE     | 25     |
 | ORG-IPTL2-RIPE    | 25     |
 | ORG-JA600-RIPE    | 25     |
+| ORG-KK148-RIPE    | 25     |
 | ORG-NA302-RIPE    | 25     |
 | ORG-SH141-RIPE    | 25     |
 | ORG-SIYR4-RIPE    | 25     |
@@ -703,6 +710,7 @@
 | ORG-BGL3-RIPE     | 24     |
 | ORG-DCTL3-RIPE    | 24     |
 | ORG-EA29-RIPE     | 24     |
+| ORG-LNL43-RIPE    | 24     |
 | ORG-MSL15-RIPE    | 24     |
 | ORG-OB3-RIPE      | 24     |
 | ORG-PB208-RIPE    | 24     |
@@ -725,6 +733,7 @@
 | NMRT              | 23     |
 | OMNIT-8           | 23     |
 | ORG-AS25-RIPE     | 23     |
+| ORG-MEA38-RIPE    | 23     |
 | ORG-SB523-RIPE    | 23     |
 | ORG-Td6-RIPE      | 23     |
 | ORG-UDCL1-RIPE    | 23     |
@@ -757,6 +766,7 @@
 | CDE-12            | 21     |
 | DATTO             | 21     |
 | DFD-5             | 21     |
+| DL-167            | 21     |
 | DUOCO             | 21     |
 | EXLK              | 21     |
 | HOMETE            | 21     |
@@ -799,6 +809,7 @@
 | ORG-BLCK1-RIPE    | 20     |
 | ORG-CCSC6-RIPE    | 20     |
 | ORG-CI158-RIPE    | 20     |
+| ORG-CSF5-RIPE     | 20     |
 | ORG-DRS3-RIPE     | 20     |
 | ORG-EdPe1-RIPE    | 20     |
 | ORG-FNS23-RIPE    | 20     |
@@ -836,6 +847,7 @@
 | ORG-CH8-RIPE      | 19     |
 | ORG-Cs154-RIPE    | 19     |
 | ORG-GGdC1-RIPE    | 19     |
+| ORG-JDIJ1-RIPE    | 19     |
 | ORG-LNG5-RIPE     | 19     |
 | ORG-NGSL3-RIPE    | 19     |
 | ORG-PS27-RIPE     | 19     |
@@ -854,6 +866,7 @@
 | VIANE-4           | 19     |
 | VIPO              | 19     |
 | AT                | 18     |
+| BFL-18            | 18     |
 | BL-216            | 18     |
 | CJM-6             | 18     |
 | HBC-73            | 18     |
@@ -924,6 +937,7 @@
 | ORG-PA1397-RIPE   | 17     |
 | ORG-RESL1-RIPE    | 17     |
 | ORG-SA4902-RIPE   | 17     |
+| ORG-SA5028-RIPE   | 17     |
 | ORG-SO162-RIPE    | 17     |
 | PENC              | 17     |
 | SLICCO-1          | 17     |
@@ -1001,6 +1015,7 @@
 | GRMT              | 15     |
 | GRT-7             | 15     |
 | HAWAI-3           | 15     |
+| IC-1621           | 15     |
 | IDEAO-1           | 15     |
 | IL-895            | 15     |
 | KCA-7             | 15     |
@@ -1079,7 +1094,6 @@
 | ORG-ICGd1-RIPE    | 14     |
 | ORG-JE5-RIPE      | 14     |
 | ORG-KSA63-RIPE    | 14     |
-| ORG-LNL43-RIPE    | 14     |
 | ORG-LS285-RIPE    | 14     |
 | ORG-ML638-RIPE    | 14     |
 | ORG-MT7-RIPE      | 14     |
@@ -1115,6 +1129,7 @@
 | CUBL              | 13     |
 | EC-TCLT10-LACNIC  | 13     |
 | ETC-84            | 13     |
+| ETHER-2           | 13     |
 | FIDN              | 13     |
 | FORKN             | 13     |
 | GHT-6             | 13     |
@@ -1123,6 +1138,7 @@
 | IL-494            | 13     |
 | LC-855            | 13     |
 | MT-757            | 13     |
+| NETWO-162         | 13     |
 | NORTEX-1          | 13     |
 | NORTHW-9-Z        | 13     |
 | ORG-ACI5-RIPE     | 13     |
@@ -1133,6 +1149,7 @@
 | ORG-LUL9-RIPE     | 13     |
 | ORG-MVA21-RIPE    | 13     |
 | ORG-NCSI1-RIPE    | 13     |
+| ORG-NI139-RIPE    | 13     |
 | ORG-OL329-RIPE    | 13     |
 | ORG-PC403-RIPE    | 13     |
 | ORG-SBGf1-RIPE    | 13     |
@@ -1168,6 +1185,7 @@
 | ETEXC             | 12     |
 | GC-152            | 12     |
 | GETWI             | 12     |
+| GOOGL-1           | 12     |
 | GRGE              | 12     |
 | HC-3              | 12     |
 | HONTE-1           | 12     |
@@ -1221,10 +1239,12 @@
 | CFUT              | 11     |
 | CHCK              | 11     |
 | CISL-22           | 11     |
+| CITYO-310         | 11     |
 | CN-238            | 11     |
 | DCCVL             | 11     |
 | DEPA              | 11     |
 | DIGIC-2           | 11     |
+| DS-1150           | 11     |
 | DSL-73            | 11     |
 | FBL-82            | 11     |
 | GLEC-16           | 11     |
@@ -1241,6 +1261,7 @@
 | NL-771            | 11     |
 | NNSL-156          | 11     |
 | ORG-CL129-RIPE    | 11     |
+| ORG-CTA42-RIPE    | 11     |
 | ORG-DEAC1-RIPE    | 11     |
 | ORG-GA13-RIPE     | 11     |
 | ORG-GIL34-RIPE    | 11     |
@@ -1288,6 +1309,7 @@
 | USA-13            | 11     |
 | UTA-9             | 11     |
 | UTAA              | 11     |
+| VG                | 11     |
 | VGPE              | 11     |
 | VSNT              | 11     |
 | WITTE-1           | 11     |
@@ -1311,6 +1333,7 @@
 | FASTT             | 10     |
 | FDCSE             | 10     |
 | GCASL             | 10     |
+| GLOBA-199         | 10     |
 | GVT-2             | 10     |
 | HARVAR            | 10     |
 | HPSL-1            | 10     |
@@ -1370,6 +1393,7 @@
 | UNITED-190        | 10     |
 | UNIVER-24         | 10     |
 | UNIVER-294        | 10     |
+| VFL-79            | 10     |
 | VV-174            | 10     |
 | WKRT              | 10     |
 | WSKT              | 10     |
@@ -1379,6 +1403,7 @@
 | ADC-96            | 9      |
 | AF-397            | 9      |
 | ALTIU             | 9      |
+| AR-CPEO3-LACNIC   | 9      |
 | ASU               | 9      |
 | AT-2              | 9      |
 | AWL-80            | 9      |
@@ -1393,6 +1418,7 @@
 | CL-STSP4-LACNIC   | 9      |
 | CS-861            | 9      |
 | CW-UTSU-LACNIC    | 9      |
+| DIGIT-215         | 9      |
 | EL-93             | 9      |
 | ELLIN             | 9      |
 | EMERY             | 9      |
@@ -1420,6 +1446,7 @@
 | MMU-9             | 9      |
 | MTLT              | 9      |
 | MWL-22            | 9      |
+| NB-374            | 9      |
 | NFT-9             | 9      |
 | OL-144            | 9      |
 | ORG-ADSI1-RIPE    | 9      |
@@ -1441,6 +1468,7 @@
 | ORG-PC493-RIPE    | 9      |
 | ORG-PO37-RIPE     | 9      |
 | ORG-PSzo7-RIPE    | 9      |
+| ORG-QCL9-RIPE     | 9      |
 | ORG-SL2-RIPE      | 9      |
 | ORG-SMYE1-RIPE    | 9      |
 | ORG-Ss22-RIPE     | 9      |
@@ -1503,6 +1531,7 @@
 | FBL-54            | 8      |
 | FL-369            | 8      |
 | FL-460            | 8      |
+| FMT-15            | 8      |
 | GCP-21            | 8      |
 | GFL-53            | 8      |
 | GIT-Z             | 8      |
@@ -1530,6 +1559,7 @@
 | MULTA             | 8      |
 | MVT-15            | 8      |
 | MVTIC             | 8      |
+| NL                | 8      |
 | NRDK              | 8      |
 | NSL-375           | 8      |
 | OCL-29            | 8      |
@@ -1541,6 +1571,7 @@
 | ORG-ATL6-AP       | 8      |
 | ORG-CR158-RIPE    | 8      |
 | ORG-DIC1-RIPE     | 8      |
+| ORG-DSPL3-RIPE    | 8      |
 | ORG-DZTD1-RIPE    | 8      |
 | ORG-EA207-RIPE    | 8      |
 | ORG-EG4-RIPE      | 8      |
@@ -1571,7 +1602,9 @@
 | PL-884            | 8      |
 | PROFI-33          | 8      |
 | QUALYS            | 8      |
+| RC-342            | 8      |
 | RULC              | 8      |
+| SBL-22            | 8      |
 | SCTL-8            | 8      |
 | SFL-248           | 8      |
 | SIENA             | 8      |
@@ -1581,6 +1614,7 @@
 | UIAI              | 8      |
 | UNIVER-239        | 8      |
 | UNIVER-25-Z       | 8      |
+| UNM-Z             | 8      |
 | VEC-58            | 8      |
 | WCTW              | 8      |
 | WEL-21            | 8      |
@@ -1756,8 +1790,10 @@
 | WSIP-Z            | 7      |
 | WT-1              | 7      |
 | WWL-87            | 7      |
+| XTC-8             | 7      |
 | YVT               | 7      |
 | AERWA             | 6      |
+| AES-75            | 6      |
 | AGTC              | 6      |
 | AL-3015           | 6      |
 | AL-319            | 6      |
@@ -1792,6 +1828,7 @@
 | CWRU-Z            | 6      |
 | DAYST-7           | 6      |
 | DIL-134           | 6      |
+| DS-589            | 6      |
 | DWW-1             | 6      |
 | EC-98             | 6      |
 | ECT-31            | 6      |
@@ -1886,6 +1923,7 @@
 | PCL-353           | 6      |
 | PDNS-1            | 6      |
 | PENTEL            | 6      |
+| PHL-85            | 6      |
 | PTC-167           | 6      |
 | PWRTC-1           | 6      |
 | QAC-4             | 6      |
@@ -1935,6 +1973,7 @@
 | WCL-87            | 6      |
 | WEL-17            | 6      |
 | WHID              | 6      |
+| WHOLE-125         | 6      |
 | YALEUN-Z          | 6      |
 | YELCOT            | 6      |
 | ABL-222           | 5      |
@@ -2013,8 +2052,10 @@
 | HGED              | 5      |
 | HL-658            | 5      |
 | HL-718            | 5      |
+| HMFL-3            | 5      |
 | HNL-28            | 5      |
 | HOSTI-13          | 5      |
+| HOSTZ-1           | 5      |
 | HT-DIHA-LACNIC    | 5      |
 | IBL-22            | 5      |
 | ICT-42            | 5      |
@@ -2031,6 +2072,7 @@
 | KPUTE             | 5      |
 | KVW-2             | 5      |
 | LISL-2            | 5      |
+| LNET-Z            | 5      |
 | MCL-2275          | 5      |
 | MFL-112           | 5      |
 | ML-1432           | 5      |
@@ -2102,6 +2144,7 @@
 | ORG-WFSZ1-RIPE    | 5      |
 | ORG-mA8-RIPE      | 5      |
 | PCT-131           | 5      |
+| PCT-17            | 5      |
 | PCT-7             | 5      |
 | PES-72            | 5      |
 | PFL-75            | 5      |
@@ -2156,6 +2199,7 @@
 | VENTU-40          | 5      |
 | VPBIN-1           | 5      |
 | VRTC              | 5      |
+| WCCC-Z            | 5      |
 | WCU-1             | 5      |
 | WIREF             | 5      |
 | WL-724            | 5      |
@@ -2219,6 +2263,7 @@
 | CO-GFSA3-LACNIC   | 4      |
 | CO-INSA50-LACNIC  | 4      |
 | CONCOR-7-Z        | 4      |
+| CRTA              | 4      |
 | CSU-2-Z           | 4      |
 | CTC-128           | 4      |
 | CTT-67            | 4      |
@@ -2243,6 +2288,7 @@
 | EJAY              | 4      |
 | EMCL-10           | 4      |
 | EMORYU            | 4      |
+| EN-139            | 4      |
 | EPBCP             | 4      |
 | ESCL-2            | 4      |
 | ESTU              | 4      |
@@ -2261,6 +2307,7 @@
 | HIAWA-1           | 4      |
 | HMCM              | 4      |
 | HNSUL-1           | 4      |
+| HWLC-1            | 4      |
 | ICN-Z             | 4      |
 | INDCO             | 4      |
 | INTEG-13          | 4      |
@@ -2299,8 +2346,10 @@
 | MSN-15            | 4      |
 | MSRG              | 4      |
 | MSU-2-Z           | 4      |
+| MTCC-1            | 4      |
 | MUS-2             | 4      |
 | NBL-73            | 4      |
+| NCATS-Z           | 4      |
 | NCC-115           | 4      |
 | NCC-119           | 4      |
 | NCWC-2            | 4      |
@@ -2329,6 +2378,7 @@
 | ORG-CC3-RIPE      | 4      |
 | ORG-CCL47-RIPE    | 4      |
 | ORG-CI40-RIPE     | 4      |
+| ORG-CIL1-AFRINIC  | 4      |
 | ORG-CL809-RIPE    | 4      |
 | ORG-CSdT1-AFRINIC | 4      |
 | ORG-DA1385-RIPE   | 4      |
@@ -2340,6 +2390,7 @@
 | ORG-GTYC1-RIPE    | 4      |
 | ORG-HPL9-AP       | 4      |
 | ORG-ICL1-AP       | 4      |
+| ORG-ICSa1-RIPE    | 4      |
 | ORG-IEAO1-RIPE    | 4      |
 | ORG-INL27-RIPE    | 4      |
 | ORG-JTC1-RIPE     | 4      |
@@ -2365,6 +2416,7 @@
 | ORG-SAM9-RIPE     | 4      |
 | ORG-SCZN1-RIPE    | 4      |
 | ORG-SL1028-RIPE   | 4      |
+| ORG-VIL3-RIPE     | 4      |
 | ORG-WIS1-RIPE     | 4      |
 | ORG-ZN6-RIPE      | 4      |
 | ORG-ZST1-RIPE     | 4      |
@@ -2386,6 +2438,7 @@
 | PWU-2             | 4      |
 | PWU-2-Z           | 4      |
 | QCL-5             | 4      |
+| RC-1545           | 4      |
 | RCL-267           | 4      |
 | RL-591            | 4      |
 | RL-912            | 4      |
@@ -2408,6 +2461,7 @@
 | SKYRU-2           | 4      |
 | SL-122            | 4      |
 | SL-1454           | 4      |
+| SL-1842           | 4      |
 | SL-2070           | 4      |
 | SL-2142           | 4      |
 | SMA-42            | 4      |
@@ -2454,6 +2508,7 @@
 | UWM               | 4      |
 | UWM-3             | 4      |
 | VBL-64            | 4      |
+| VC-629            | 4      |
 | VL-42             | 4      |
 | VT-255            | 4      |
 | WCL-188           | 4      |
@@ -2486,6 +2541,7 @@
 | AR-CPMS-LACNIC    | 3      |
 | AR-GASR4-LACNIC   | 3      |
 | AR-RESR14-LACNIC  | 3      |
+| AR-TELC4-LACNIC   | 3      |
 | ARBORN            | 3      |
 | ARUBA             | 3      |
 | ASU-1             | 3      |
@@ -2564,6 +2620,7 @@
 | FNEL              | 3      |
 | FPU-14            | 3      |
 | FRANT             | 3      |
+| FTL-125           | 3      |
 | GC-316            | 3      |
 | GCPU              | 3      |
 | GCRC              | 3      |
@@ -2581,6 +2638,7 @@
 | HL-732            | 3      |
 | HLL-57            | 3      |
 | HMPL              | 3      |
+| HOMET-4           | 3      |
 | HRVT              | 3      |
 | HSU-Z             | 3      |
 | HT-THTE-LACNIC    | 3      |
@@ -2691,9 +2749,11 @@
 | ORG-Ls55-RIPE     | 3      |
 | ORG-MEL4-RIPE     | 3      |
 | ORG-MK149-RIPE    | 3      |
+| ORG-ML394-RIPE    | 3      |
 | ORG-MLR2-RIPE     | 3      |
 | ORG-MTC2-AFRINIC  | 3      |
 | ORG-NC22-RIPE     | 3      |
+| ORG-OBSS2-RIPE    | 3      |
 | ORG-OCS1-RIPE     | 3      |
 | ORG-OL80-RIPE     | 3      |
 | ORG-OLI1-AFRINIC  | 3      |
@@ -2794,6 +2854,7 @@
 | UNIVER-233        | 3      |
 | UNIVER-27-Z       | 3      |
 | UNIVER-45         | 3      |
+| URBN              | 3      |
 | USF               | 3      |
 | UWEC-Z            | 3      |
 | VCCS              | 3      |
@@ -2834,6 +2895,7 @@
 | AR-GEFI1-LACNIC   | 2      |
 | ARDC              | 2      |
 | ASSB              | 2      |
+| AVCL-19           | 2      |
 | BCC-54            | 2      |
 | BCL-432           | 2      |
 | BCSD-4            | 2      |
@@ -2856,9 +2918,11 @@
 | C01896133         | 2      |
 | C07009654         | 2      |
 | CANAD-67          | 2      |
+| CARROL            | 2      |
 | CB-1526           | 2      |
 | CB-1534           | 2      |
 | CBC-463           | 2      |
+| CBEC-2            | 2      |
 | CC-620            | 2      |
 | CCC-1332          | 2      |
 | CCCCD             | 2      |
@@ -2894,6 +2958,8 @@
 | CTC-216           | 2      |
 | CUA-16            | 2      |
 | CUNY-Z            | 2      |
+| CV-212            | 2      |
+| CVIL-4            | 2      |
 | CYBER-134         | 2      |
 | DEDCG             | 2      |
 | DEL-81            | 2      |
@@ -2903,6 +2969,7 @@
 | DIGIT-270         | 2      |
 | DLTA              | 2      |
 | DN-151            | 2      |
+| DNTI              | 2      |
 | DO-BIDO1-LACNIC   | 2      |
 | DO-CMCS-LACNIC    | 2      |
 | DOGE              | 2      |
@@ -2910,6 +2977,8 @@
 | DT-718            | 2      |
 | EAU-1             | 2      |
 | EBWEL             | 2      |
+| EC-TSAT4-LACNIC   | 2      |
+| ECTIS             | 2      |
 | ECTY              | 2      |
 | EIW-1             | 2      |
 | EKU               | 2      |
@@ -2947,6 +3016,8 @@
 | GWU-Z             | 2      |
 | HARDIN            | 2      |
 | HBL-92            | 2      |
+| HCC-323           | 2      |
+| HCT-18            | 2      |
 | HCTR              | 2      |
 | HEL-86            | 2      |
 | HIL-127           | 2      |
@@ -2971,6 +3042,7 @@
 | INL-60            | 2      |
 | INTEG-233         | 2      |
 | IT-350            | 2      |
+| ITL-248           | 2      |
 | JACOB-19          | 2      |
 | JBEL              | 2      |
 | JC-39             | 2      |
@@ -3015,6 +3087,7 @@
 | MESSA-5           | 2      |
 | MIC-Z             | 2      |
 | MICHW             | 2      |
+| MICRO-201         | 2      |
 | MINET-1           | 2      |
 | ML-1400           | 2      |
 | MMC-53            | 2      |
@@ -3074,6 +3147,7 @@
 | ORG-EMSL4-RIPE    | 2      |
 | ORG-FAS29-RIPE    | 2      |
 | ORG-FEGR1-RIPE    | 2      |
+| ORG-FMAV1-RIPE    | 2      |
 | ORG-FTH1-AP       | 2      |
 | ORG-GIPL2-RIPE    | 2      |
 | ORG-GKL1-AFRINIC  | 2      |
@@ -3081,6 +3155,7 @@
 | ORG-GSZO51-RIPE   | 2      |
 | ORG-Gs42-RIPE     | 2      |
 | ORG-GsTG1-RIPE    | 2      |
+| ORG-HCTG1-RIPE    | 2      |
 | ORG-HG58-RIPE     | 2      |
 | ORG-HI15-AP       | 2      |
 | ORG-II207-RIPE    | 2      |
@@ -3111,6 +3186,7 @@
 | ORG-ON69-RIPE     | 2      |
 | ORG-Ol14-RIPE     | 2      |
 | ORG-PC1509-RIPE   | 2      |
+| ORG-PC1691-RIPE   | 2      |
 | ORG-PL619-RIPE    | 2      |
 | ORG-Ps1-RIPE      | 2      |
 | ORG-QZSQ1-AP      | 2      |
@@ -3161,11 +3237,13 @@
 | QISF              | 2      |
 | QNG-2             | 2      |
 | RALLS-2           | 2      |
+| RCL-171           | 2      |
 | RCSL-20           | 2      |
 | RINET             | 2      |
 | RIT-3-Z           | 2      |
 | RIT-4             | 2      |
 | RL-461            | 2      |
+| RNL-46            | 2      |
 | ROANOK-Z          | 2      |
 | RSC-18            | 2      |
 | RSCN              | 2      |
@@ -3182,13 +3260,17 @@
 | SFS-17            | 2      |
 | SHSU-Z            | 2      |
 | SIL-257           | 2      |
+| SINL-10           | 2      |
 | SIU               | 2      |
 | SJT-1             | 2      |
 | SKYLI-14          | 2      |
+| SL-2239           | 2      |
 | SMBS-11           | 2      |
+| SMITHS-1          | 2      |
 | SOL-42            | 2      |
 | SPNN              | 2      |
 | SRU-Z             | 2      |
+| SSC-276           | 2      |
 | STANFO-Z          | 2      |
 | STCLA             | 2      |
 | STONEH            | 2      |
@@ -3229,6 +3311,7 @@
 | ULAL              | 2      |
 | UMAN              | 2      |
 | UMBCU-Z           | 2      |
+| UMD               | 2      |
 | UNIVER-136-Z      | 2      |
 | UNIVER-139        | 2      |
 | UNIVER-175-Z      | 2      |
@@ -3259,6 +3342,7 @@
 | VISTA-66          | 2      |
 | VTSL-1            | 2      |
 | WASHIN-Z          | 2      |
+| WBTSNY            | 2      |
 | WEBFL             | 2      |
 | WESLEY-2-Z        | 2      |
 | WESTPA            | 2      |
@@ -3281,6 +3365,7 @@
 | YCP               | 2      |
 | YIS               | 2      |
 | YL-22             | 2      |
+| ZMC-5             | 2      |
 | AC-4873           | 1      |
 | ACCX              | 1      |
 | ACT-158           | 1      |
@@ -3290,12 +3375,16 @@
 | AL-398            | 1      |
 | ALBRIG            | 1      |
 | ALPHAR-2          | 1      |
+| AMU-6             | 1      |
 | ANDREW-10-Z       | 1      |
 | ASU-2-Z           | 1      |
 | ASU-3-Z           | 1      |
 | AUBURN            | 1      |
 | BAYLOR-Z          | 1      |
 | BC-617            | 1      |
+| BCPS-Z            | 1      |
+| BCSB-3            | 1      |
+| BCT-31            | 1      |
 | BCU               | 1      |
 | BEMC              | 1      |
 | BENED-3           | 1      |
@@ -3343,6 +3432,7 @@
 | C02376049         | 1      |
 | C02393795         | 1      |
 | C02430838         | 1      |
+| C02488763         | 1      |
 | C02577769         | 1      |
 | C02597717         | 1      |
 | C02610758         | 1      |
@@ -3368,6 +3458,7 @@
 | C04826229         | 1      |
 | C04881382         | 1      |
 | C04982238         | 1      |
+| C05009924         | 1      |
 | C05320342         | 1      |
 | C05636234         | 1      |
 | C05885334         | 1      |
@@ -3391,10 +3482,12 @@
 | C07375695         | 1      |
 | C07382294         | 1      |
 | C07432715         | 1      |
+| C07480276         | 1      |
 | C07484646         | 1      |
 | C07503069         | 1      |
 | C07532065         | 1      |
 | C07558832         | 1      |
+| C07560946         | 1      |
 | C07579778         | 1      |
 | C07599672         | 1      |
 | C07625980         | 1      |
@@ -3406,15 +3499,18 @@
 | C07882821         | 1      |
 | C08012553         | 1      |
 | C08171896         | 1      |
+| C08201932         | 1      |
 | C08739925         | 1      |
 | C08825720         | 1      |
 | C08843953         | 1      |
 | C08874420         | 1      |
+| C09005666         | 1      |
 | C09056228         | 1      |
 | C09698815         | 1      |
 | C09769311         | 1      |
 | C09966140         | 1      |
 | C10027197         | 1      |
+| C10030645         | 1      |
 | C10174700         | 1      |
 | C10193922         | 1      |
 | C10431976         | 1      |
@@ -3422,6 +3518,7 @@
 | C10643209         | 1      |
 | C10673093         | 1      |
 | C10764841         | 1      |
+| C10903461         | 1      |
 | C10941192         | 1      |
 | C10985290         | 1      |
 | C10989269         | 1      |
@@ -3470,10 +3567,13 @@
 | CCRC              | 1      |
 | CCS-73-Z          | 1      |
 | CCU-6             | 1      |
+| CDSC-1            | 1      |
+| CEDARV-Z          | 1      |
 | CGA-1             | 1      |
 | CHP-10            | 1      |
 | CITYOF-136        | 1      |
 | CL-2275           | 1      |
+| CLA-2             | 1      |
 | CLAREM-Z          | 1      |
 | CLARK-82          | 1      |
 | CLARKS-Z          | 1      |
@@ -3486,6 +3586,7 @@
 | CO-FISA18-LACNIC  | 1      |
 | CO-ISGS2-LACNIC   | 1      |
 | CO-STSA31-LACNIC  | 1      |
+| COECOL            | 1      |
 | COLBYC-Z          | 1      |
 | COLLE-7           | 1      |
 | COLLEG-2-Z        | 1      |
@@ -3525,6 +3626,8 @@
 | DL-317            | 1      |
 | DL-824            | 1      |
 | DO-ATSR1-LACNIC   | 1      |
+| DO-KSRD-LACNIC    | 1      |
+| DO-PSMS-LACNIC    | 1      |
 | DO-WELR-LACNIC    | 1      |
 | DO-WISR1-LACNIC   | 1      |
 | DSU-Z             | 1      |
@@ -3534,6 +3637,7 @@
 | EC-531            | 1      |
 | EC-HASI-LACNIC    | 1      |
 | ECSIDMAB          | 1      |
+| EDI-19            | 1      |
 | ENL-23            | 1      |
 | ENTEL-14          | 1      |
 | ESCR2-2           | 1      |
@@ -3566,6 +3670,7 @@
 | HIU-1             | 1      |
 | HL-697            | 1      |
 | HMU-1             | 1      |
+| HOFSTR-Z          | 1      |
 | HSU-1-Z           | 1      |
 | HT-TMDA9-LACNIC   | 1      |
 | IAST-Z            | 1      |
@@ -3574,18 +3679,22 @@
 | IGSL-11-Z         | 1      |
 | IMSAG             | 1      |
 | IMTN              | 1      |
+| ISD-53            | 1      |
 | ISMS              | 1      |
 | ISU-3-Z           | 1      |
 | ITS-1             | 1      |
 | IVYTEC-Z          | 1      |
 | JACKSO-1          | 1      |
 | JCU-1             | 1      |
+| JHMI-Z            | 1      |
 | JL-397            | 1      |
 | JL-404            | 1      |
+| JP-JADA-LACNIC    | 1      |
 | JS-527            | 1      |
 | KAJEE-3           | 1      |
 | KARIB-1           | 1      |
 | KINET-10          | 1      |
+| KLYS              | 1      |
 | KNL-29            | 1      |
 | KSC-8-Z           | 1      |
 | KSU-4             | 1      |
@@ -3724,6 +3833,7 @@
 | RU-36             | 1      |
 | SATL-9            | 1      |
 | SBCEO             | 1      |
+| SBU-2             | 1      |
 | SC-3899           | 1      |
 | SCAB-Z            | 1      |
 | SCANP-Z           | 1      |
@@ -3739,6 +3849,7 @@
 | SDSU-Z            | 1      |
 | SDVC-Z            | 1      |
 | SECC-5            | 1      |
+| SFUSD-Z           | 1      |
 | SHEL-3            | 1      |
 | SHENAN-Z          | 1      |
 | SHIPPE-Z          | 1      |
@@ -3751,6 +3862,7 @@
 | SJUNY-Z           | 1      |
 | SJUSD-1-Z         | 1      |
 | SL-2228           | 1      |
+| SLCC-Z            | 1      |
 | SLU-1-Z           | 1      |
 | SLU-4             | 1      |
 | SLU-Z             | 1      |
@@ -3775,6 +3887,7 @@
 | TC-5              | 1      |
 | TCPS-3            | 1      |
 | TDC-14            | 1      |
+| TFC-123           | 1      |
 | THECIT-4          | 1      |
 | THEUNI-36-Z       | 1      |
 | TRINIT-9-Z        | 1      |
@@ -3836,9 +3949,11 @@
 | WC-1118           | 1      |
 | WC-41             | 1      |
 | WCC-6-Z           | 1      |
+| WCL-178           | 1      |
 | WCU-Z             | 1      |
 | WESTNE            | 1      |
 | WGC               | 1      |
+| WILSO-44          | 1      |
 | WISD              | 1      |
 | WIZAR-3           | 1      |
 | WLU-2-Z           | 1      |
