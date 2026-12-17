@@ -16,6 +16,7 @@
 	BF	BFA	854	Burkina Faso
 	BG	BGR	100	Bulgaria
 	BH	BHR	048	Bahrain
+	BJ	BEN	204	Benin
 	BO	BOL	068	Bolivia, Plurinational State of
 	BQ	BES	535	Bonaire, Sint Eustatius and Saba
 	BR	BRA	076	Brazil
@@ -130,6 +131,7 @@
 	SL	SLE	694	Sierra Leone
 	SN	SEN	686	Senegal
 	SO	SOM	706	Somalia
+	SR	SUR	740	Suriname
 	SV	SLV	222	El Salvador
 	SY	SYR	760	Syrian Arab Republic
 	TG	TGO	768	Togo
